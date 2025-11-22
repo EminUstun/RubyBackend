@@ -1,0 +1,9 @@
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db
+.env
+.vscode/
+.idea/
+*.log
+tmp/
